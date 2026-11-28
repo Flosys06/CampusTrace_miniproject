@@ -7,7 +7,7 @@ import urllib.request
 from datetime import date
 
 # Paste your Gemini API key inside the quotes below:
-GEMINI_API_KEY = "AQ.Ab8RN6K26Zgb2-8_ZkAOY7EqkQEiOeU9Af6erJ014YQGmmqwrQ"
+GEMINI_API_KEY = ""
 
 VALID_CATEGORIES = [
     'Electronics',
